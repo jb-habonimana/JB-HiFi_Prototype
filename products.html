@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data: https://placehold.co;">
+  <title>Products – JB Hi-Fi</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+  <div class="top-promo">
+    Seen it cheaper? Ask for a JB Deal! Live chat or call 13 52 44.
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg jb-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand jb-logo" href="index.html">
+        <span class="logo-jb">JB</span><span class="logo-hifi"> Hi-Fi</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-fill me-1"></i>Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="products.html"><i class="bi bi-grid-fill me-1"></i>Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html"><i class="bi bi-envelope-fill me-1"></i>Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="nav-link cart-btn" href="#" aria-label="Shopping cart">
+              <i class="bi bi-cart3"></i>Cart
+              <span class="cart-badge" id="cartCount">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+
+  <!-- PRODUCTS GRID -->
+  <section class="section-pad">
+    <div class="container">
+
+      <!-- Filter bar -->
+      <div class="d-flex flex-wrap gap-2 mb-4 align-items-center">
+        <span class="filter-label">Filter:</span>
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="tv">TVs</button>
+        <button class="filter-btn" data-filter="laptop">Laptops</button>
+        <button class="filter-btn" data-filter="audio">Audio</button>
+        <button class="filter-btn" data-filter="phone">Phones</button>
+      </div>
+
+      <div class="row g-4" id="productGrid">
+
+        <!-- TV 1 -->
+        <div class="col-12 col-sm-6 col-md-4 product-item" data-category="tv">
+          <div class="product-card">
+            <div class="product-img-wrap">            
+              <img src="lg-oled-tv.webp" class="product-img preview-img" alt="LG OLED TV" loading="lazy">
+              <span class="product-badge">Hot Deal</span>
+            </div>
+            <div class="product-body">
+              <p class="product-category">TV</p>
+              <h3 class="product-name">LG 65" OLED C3 4K Smart TV</h3>
+              <div class="product-price">$2,495<span class="product-rrp">RRP $3,299</span></div>
+              <button class="btn jb-btn-primary w-100 mt-3 add-to-cart" data-name="LG 65&quot; OLED C3 4K Smart TV" data-price="$2,495">
+                <i class="bi bi-cart-plus me-1"></i>Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- TV 2 -->
+        <div class="col-12 col-sm-6 col-md-4 product-item" data-category="tv">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="samsung55-oled-tv.webp" class="product-img preview-img" alt="Samsung TV" loading="lazy">
+            </div>
+            <div class="product-body">
+              <p class="product-category">TV</p>
+              <h3 class="product-name">Samsung 55" QLED 4K TV</h3>
+              <div class="product-price">$1,299<span class="product-rrp">RRP $1,799</span></div>
+              <button class="btn jb-btn-primary w-100 mt-3 add-to-cart" data-name="Samsung 55&quot; QLED 4K TV" data-price="$1,299">
+                <i class="bi bi-cart-plus me-1"></i>Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Laptop 1 -->
+        <div class="col-12 col-sm-6 col-md-4 product-item" data-category="laptop">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="macbook-pro.webp" class="product-img preview-img" alt="MacBook Pro" loading="lazy">
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Laptop</p>
+              <h3 class="product-name">Apple MacBook Pro 14" M3</h3>
+              <div class="product-price">$2,999<span class="product-rrp">RRP $3,499</span></div>
+              <button class="btn jb-btn-primary w-100 mt-3 add-to-cart" data-name="Apple MacBook Pro 14&quot; M3" data-price="$2,999">
+                <i class="bi bi-cart-plus me-1"></i>Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Laptop 2 -->
+        <div class="col-12 col-sm-6 col-md-4 product-item" data-category="laptop">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="dell-xps.webp" class="product-img preview-img" alt="Dell XPS 15" loading="lazy">
+              <span class="product-badge">Limited Offer</span>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Laptop</p>
+              <h3 class="product-name">Dell XPS 15 OLED Intel i7</h3>
+              <div class="product-price">$2,199<span class="product-rrp">RRP $2,699</span></div>
+              <button class="btn jb-btn-primary w-100 mt-3 add-to-cart" data-name="Dell XPS 15 OLED Intel i7" data-price="$2,199">
+                <i class="bi bi-cart-plus me-1"></i>Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Audio 1 -->
+        <div class="col-12 col-sm-6 col-md-4 product-item" data-category="audio">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="Sony-headphones.webp" class="product-img preview-img" alt="Sony Headphones" loading="lazy">
+              <span class="product-badge">Best Seller</span>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Audio</p>
+              <h3 class="product-name">Sony WH-1000XM5 Headphones</h3>
+              <div class="product-price">$449<span class="product-rrp">RRP $549</span></div>
+              <button class="btn jb-btn-primary w-100 mt-3 add-to-cart" data-name="Sony WH-1000XM5 Headphones" data-price="$449">
+                <i class="bi bi-cart-plus me-1"></i>Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Audio 2 -->
+        <div class="col-12 col-sm-6 col-md-4 product-item" data-category="audio">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="JBL Charge 5 Bluetooth Speaker.webp" class="product-img preview-img" alt="JBL Speaker" loading="lazy">
+              <span class="product-badge">Sale</span>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Audio</p>
+              <h3 class="product-name">JBL Charge 5 Bluetooth Speaker</h3>
+              <div class="product-price">$199<span class="product-rrp">RRP $249</span></div>
+              <button class="btn jb-btn-primary w-100 mt-3 add-to-cart" data-name="JBL Charge 5 Bluetooth Speaker" data-price="$199">
+                <i class="bi bi-cart-plus me-1"></i>Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phone 1 -->
+        <div class="col-12 col-sm-6 col-md-4 product-item" data-category="phone">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="iphone-16.webp" class="product-img preview-img" alt="iPhone 16 Pro" loading="lazy">
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Phone</p>
+              <h3 class="product-name">Apple iPhone 16 Pro 256GB</h3>
+              <div class="product-price">$1,799<span class="product-rrp">RRP $1,999</span></div>
+              <button class="btn jb-btn-primary w-100 mt-3 add-to-cart" data-name="Apple iPhone 16 Pro 256GB" data-price="$1,799">
+                <i class="bi bi-cart-plus me-1"></i>Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phone 2 -->
+        <div class="col-12 col-sm-6 col-md-4 product-item" data-category="phone">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="samsung-phone.webp" class="product-img preview-img" alt="Samsung Galaxy S24 Ultra" loading="lazy">
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Phone</p>
+              <h3 class="product-name">Samsung Galaxy S24 Ultra 512GB</h3>
+              <div class="product-price">$1,849<span class="product-rrp">RRP $2,149</span></div>
+              <button class="btn jb-btn-primary w-100 mt-3 add-to-cart" data-name="Samsung Galaxy S24 Ultra 512GB" data-price="$1,849">
+                <i class="bi bi-cart-plus me-1"></i>Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Laptop 3 -->
+        <div class="col-12 col-sm-6 col-md-4 product-item" data-category="laptop">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="lenovo-thinkPad.webp" class="product-img preview-img" alt="Lenovo ThinkPad" loading="lazy">
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Laptop</p>
+              <h3 class="product-name">Lenovo ThinkPad X1 Carbon</h3>
+              <div class="product-price">$1,899<span class="product-rrp">RRP $2,299</span></div>
+              <button class="btn jb-btn-primary w-100 mt-3 add-to-cart" data-name="Lenovo ThinkPad X1 Carbon" data-price="$1,899">
+                <i class="bi bi-cart-plus me-1"></i>Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="jb-toast" role="alert" aria-live="polite">
+    <i class="bi bi-check-circle-fill me-2"></i>
+    <span id="toastMsg">Item added to cart!</span>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="jb-footer">
+    <div class="container text-center">
+      <p class="mb-1"><span class="logo-jb">JB</span><span class="logo-hifi"> Hi-Fi</span> &mdash; Prototype UI</p>
+      <p class="footer-note">UED100 Assessment 3 &middot; Jean Bosco Habonimana &middot; A00145497</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="cart.js"></script>
+  <script>
+    // Category filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const productItems = document.querySelectorAll('.product-item');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        productItems.forEach(item => {
+          item.style.display = (filter === 'all' || item.dataset.category === filter) ? '' : 'none';
+        });
+      });
+    });
+
+    // Image preview popup
+    document.querySelectorAll('.preview-img').forEach(img => {
+      img.addEventListener('click', () => {
+        if (typeof Swal !== 'undefined') {
+          Swal.fire({
+            imageUrl: img.src,
+            imageAlt: img.alt,
+            title: img.alt,
+            showCloseButton: true,
+            showConfirmButton: false,
+            width: '800px',
+            padding: '1rem',
+            background: '#1a1a1a',
+            color: '#ffffff'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
